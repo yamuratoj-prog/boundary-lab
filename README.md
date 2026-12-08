@@ -90,6 +90,3 @@ boundary-lab/
   LICENSE
 ```
 
-## Лицензия
-
-MIT, см. файл LICENSE.
